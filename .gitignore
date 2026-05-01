@@ -1,0 +1,19 @@
+# macOS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux metadata
+.Trash-*
+.directory
+
+# Editor swap / backup files
+*~
+*.swp
+*.swo
+*.bak
+
+# Local environment
+.env
+.env.local
